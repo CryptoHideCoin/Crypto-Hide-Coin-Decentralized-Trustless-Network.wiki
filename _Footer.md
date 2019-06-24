@@ -1,0 +1,1 @@
+Edition 2019 - **Crypto Hide Coin** _Official Documents_
